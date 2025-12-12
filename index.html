@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pré-cadastro - TQ-BJJ</title>
+<style>
+body {
+  font-family: Arial, sans-serif;
+  background: #1a1a1a;
+  color: #fff;
+  margin: 0;
+  padding: 0;
+}
+.container {
+  max-width: 600px;
+  margin: 0 auto;
+  padding: 20px;
+}
+h1, h2 {
+  text-align: center;
+  color: #ff6347;
+}
+p {
+  color: #ddd;
+}
+.card {
+  background: #2d2d2d;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.5);
+  margin-top: 20px;
+}
+label {
+  display: block;
+  margin-top: 15px;
+  font-weight: bold;
+}
+input, select, textarea {
+  width: 100%;
+  padding: 10px;
+  margin-top: 5px;
+  border: none;
+  border-radius: 4px;
+  background: #1a1a1a;
+  color: #fff;
+}
+button {
+  background: #ff6347;
+  color: #fff;
+  border: none;
+  padding: 10px 20px;
+  margin-top: 20px;
+  cursor: pointer;
+  border-radius: 4px;
+  width: 100%;
+  font-size: 16px;
+}
+button:hover {
+  background: #cc4f38;
+}
+.small {
+  font-size: 12px;
+  color: #aaa;
+  margin-top: 8px;
+}
+a {
+  color: #ff6347;
+}
+</style>
+</head>
+<body>
+<div class="container">
+  <h1>TQ-BJJ - Thiago Quintanilha BJJ</h1>
+  <p style="text-align:center;">
+    Pré-cadastro online para aulas de Jiu-Jitsu Infantil, Juvenil e Adulto.<br>
+    Após o envio, entraremos em contato para confirmar horários e vagas.
+  </p>
+
+  <div class="card">
+    <!-- Envia para o seu e-mail pelo FormSubmit -->
+    <form action="https://formsubmit.co/tqbjj2@gmail.com" method="POST">
+      <!-- configurações do FormSubmit -->
+      <input type="hidden" name="_subject" value="Pré-cadastro TQ-BJJ">
+      <input type="hidden" name="_template" value="table">
+      <input type="hidden" name="_captcha" value="false">
+      <!-- opcional: página de obrigado
+      <input type="hidden" name="_next" value="https://tqbjj.github.io/obrigado.html">
+      -->
+
+      <h2>Formulário de Pré-cadastro</h2>
+
+      <label>Nome completo do aluno</label>
+      <input type="text" name="nome_aluno" required>
+
+      <label>Data de nascimento do aluno</label>
+      <input type="date" name="nascimento_aluno" required>
+
+      <label>Nome do responsável</label>
+      <input type="text" name="responsavel" required>
+
+      <label>Telefone do responsável (WhatsApp)</label>
+      <input type="tel" name="telefone_responsavel" required placeholder="Ex: 22 99999-9999">
+
+      <label>E-mail do responsável</label>
+      <input type="email" name="email_responsavel" required>
+
+      <label>Turma / Horário desejado</label>
+      <select name="turma_desejada" required>
+        <option value="">Selecione</option>
+        <option>Kids (7 a 15 anos) – Seg/Qua/Sex – 10h</option>
+        <option>Kids (4 a 6 anos) – Seg/Qua/Sex – 18h20</option>
+        <option>Kids (7 a 9 anos) – Seg/Qua – 19h30</option>
+        <option>Kids (10 a 15 anos) – Ter/Qui – 19h</option>
+        <option>Kids 5 (7 a 15 anos) – Seg/Qua/Sex – 17h20</option>
+        <option>Kids 6 Avançada (7 a 15 anos) – Qua/Sex – 20h30</option>
+        <option>Adulto – Jiu-Jitsu – Ter/Qui/Sex – 19h45</option>
+        <option>Adulto – Jiu-Jitsu – Seg/Qua – 6h e 7h30</option>
+        <option>Adulto – NO-GI – Seg/Ter – 21h</option>
+        <option>Kids – NO-GI – Sáb – 9h</option>
+      </select>
+
+      <label>Objetivo principal com o Jiu-Jitsu</label>
+      <select name="objetivo" required>
+        <option value="">Selecione</option>
+        <option>Atividade física e saúde</option>
+        <option>Disciplina, foco e comportamento</option>
+        <option>Competição (campeonatos)</option>
+        <option>Defesa pessoal</option>
+        <option>Outros</option>
+      </select>
+
+      <label>Observações importantes (saúde, TDAH, TEA, horários específicos, etc.)</label>
+      <textarea name="observacoes" rows="4" placeholder="Se quiser, descreva necessidades especiais, restrições de horário ou dúvidas."></textarea>
+
+      <button type="submit">Enviar pré-cadastro</button>
+
+      <p class="small">
+        Ao enviar, você concorda em ser contatado pela equipe TQ-BJJ por WhatsApp, telefone ou e-mail para confirmação de dados e agendamento da aula experimental.
+      </p>
+    </form>
+  </div>
+
+  <p class="small" style="text-align:center;margin-top:16px;">
+    Já é aluno? Acesse o painel interno da academia no link: 
+    <a href="https://tqbjj.github.io/alunosficha/" target="_blank">Cadastro de Alunos</a>
+  </p>
+</div>
+</body>
+</html>
